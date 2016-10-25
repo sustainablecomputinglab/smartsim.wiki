@@ -4,6 +4,10 @@ Welcome to the smartsim wiki!
 
 https://raw.githubusercontent.com/sustainablecomputinglab/smartsim/master/README.md
 
+[sdfasfafas](https://raw.githubusercontent.com/sustainablecomputinglab/smartsim/master/wiki_graphs/safdadsfafasfsadf.tiff)
+
+
+
 
 
 # ![safdadsfafasfsadf](safdadsfafasfsadf.tiff)
