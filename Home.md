@@ -10,7 +10,13 @@ Unfortunately, a significant barrier to evaluating energy analytics is the overh
 
 To address the problem, we develop SmartSim, a publicly-available device-accurate smart home energy trace generator. SmartSim generates energy usage traces for devices by combining a device energy model, which captures its pattern of energy usage when active, with a device usage model, which specifies its frequency, duration, and time of activity. SmartSim then generates aggregate energy data for a simulated home by combining the data from each device. We integrate SmartSim with NILM-TK, a publicly- available toolkit for Non-Intrusive Load Monitoring (NILM), and compare its synthetically generated traces with traces from a real home to show they yield similar quantitative and qualitative results for representative energy analytics.
 
-<img src="https://people.cs.umass.edu/~dong/sim.jpg" alt="Drawing" style="width: 25% height: 25%;"/>
+
+
+<img src="https://github.com/sustainablecomputinglab/smartsim/blob/master/wiki_graphs/pipeline.pdf" alt="Drawing" style="width: 25% height: 25%;"/>
+
+
+
+<img src="https://raw.githubusercontent.com/sustainablecomputinglab/smartsim/master/wiki_graphs/safdadsfafasfsadf.tiff" alt="Drawing" style="width: 25% height: 25%;"/>
 
 [Current state of the project]
 
