@@ -12,7 +12,7 @@ To address the problem, we develop SmartSim, a publicly-available device-accurat
 
 
 
-[](https://github.com/sustainablecomputinglab/smartsim/blob/master/wiki_graphs/pipeline.pdf)
+https://github.com/sustainablecomputinglab/smartsim/blob/master/wiki_graphs/pipeline.pdf
 
 
 
