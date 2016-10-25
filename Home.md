@@ -8,6 +8,10 @@ https://raw.githubusercontent.com/sustainablecomputinglab/smartsim/master/README
 
 
 
+![https://raw.githubusercontent.com/sustainablecomputinglab/smartsim/master/wiki_graphs/safdadsfafasfsadf.tiff]()
+
+
+
 
 
 # ![safdadsfafasfsadf](safdadsfafasfsadf.tiff)
