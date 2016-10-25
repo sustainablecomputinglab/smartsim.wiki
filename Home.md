@@ -12,11 +12,9 @@ To address the problem, we develop SmartSim, a publicly-available device-accurat
 
 
 
-https://github.com/sustainablecomputinglab/smartsim/blob/master/wiki_graphs/pipeline.pdf
 
 
-
-<img src="https://raw.githubusercontent.com/sustainablecomputinglab/smartsim/master/wiki_graphs/safdadsfafasfsadf.tiff" alt="Drawing" style="width: 25% height: 25%;"/>
+<img src="https://cloud.githubusercontent.com/assets/6586953/19704718/c12d7a9c-9ad6-11e6-9e03-e83e1d552065.jpg" alt="Drawing" style="width: 80% height: 50%;"/>
 
 [Current state of the project]
 
