@@ -1,0 +1,1 @@
+Twenty-five devices models are included with the current release.
