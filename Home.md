@@ -26,7 +26,7 @@ Install of NILMTK:
 
 [1] NILMTK Install:
 
-Please refer to [NILMTK](http://nilmtk.github.io/nilmtk/master/install.html) installation instructions page to install the NILMTK toolkit. 
+Please refer to [NILMTK](https://github.com/nilmtk/nilmtk/blob/master/README.md) installation instructions page to install the NILMTK toolkit. 
 
 After installation, please use "nosetests" command to test it.
 
