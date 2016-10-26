@@ -26,11 +26,13 @@ Install of NILMTK:
 
 [1] NILMTK Install:
 
-Please refer to [NILMTK](http://nilmtk.github.io/nilmtk/master/install.html) installation instructions page to install the NILMTK toolkit. After installation, please use "nosetests" command to test it.
+Please refer to [NILMTK](http://nilmtk.github.io/nilmtk/master/install.html) installation instructions page to install the NILMTK toolkit. 
+
+After installation, please use "nosetests" command to test it.
 
 
 
-[Authors]
+## Authors
 
 *SmartSim: A Device-Accurate Smart Home Simulator for Energy Analytics.*, In Proceedings of *the 2016 IEEE International Conference on Smart Grid Communications (SmartGridComm),* Sydney, Australia, 2016.
 
