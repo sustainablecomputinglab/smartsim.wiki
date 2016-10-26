@@ -2,7 +2,7 @@ Welcome to the smartsim wiki!
 
 # SmartSim: A Device Accurate Smart Home Simulator for Energy Analytics 
 
-[Introduction]
+## Introduction
 
 Utilities have deployed tens of millions of smart meters, which record and transmit home energy usage at fine- grained intervals. These deployments are motivating researchers to develop new energy analytics that mine smart meter data to learn insights into home energy usage and behavior. 
 
@@ -14,15 +14,11 @@ To address the problem, we develop SmartSim, a publicly-available device-accurat
 
 <img src="https://cloud.githubusercontent.com/assets/6586953/19704718/c12d7a9c-9ad6-11e6-9e03-e83e1d552065.jpg" alt="Drawing" style="width: 80% height: 70%;"/>
 
-[Current state of the project]
+## [Current state of the project]
 
 The project is in its early stages. Please note that Smart_Home_Sim is currently a research tool.
 
-[History]
-
-May 2015: v0.1 released
-
-[Install]
+## [Install]
 
 Install of Smart Home Sim:
 
@@ -33,11 +29,6 @@ Install of NILMTK:
 Please refer to [NILMTK](http://nilmtk.github.io/nilmtk/master/install.html) installation instructions page to install the NILMTK toolkit. After installation, please use "nosetests" command to test it.
 
 
-[Working Pipeline]
-
-The simulator is working as:
-
-<img src="https://people.cs.umass.edu/~dong/pipeline.png" alt="Drawing" style="width: 25% height: 25%;"/>
 
 [Authors]
 
