@@ -1,6 +1,4 @@
-Welcome to the smartsim wiki!
-
-# SmartSim: A Device Accurate Smart Home Simulator for Energy Analytics 
+# *SmartSim*: A Device Accurate Smart Home Simulator for Energy Analytics 
 
 ## Introduction
 
@@ -20,15 +18,17 @@ The project is in its early stages. Please note that Smart_Home_Sim is currently
 
 ## Install
 
-Install of Smart Home Sim:
+Install of SmartSim:
+
+Please run the setup.py included in the sources.
+
+
 
 Install of NILMTK:
 
-[1] NILMTK Install:
-
 Please refer to [NILMTK](https://github.com/nilmtk/nilmtk/blob/master/README.md) installation instructions page to install the NILMTK toolkit. 
 
-After installation, please use "nosetests" command to test it.
+After installation, please use "nosetests" command to test the correctness of NILMTK setup.
 
 
 
