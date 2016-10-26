@@ -12,9 +12,7 @@ To address the problem, we develop SmartSim, a publicly-available device-accurat
 
 
 
-
-
-<img src="https://cloud.githubusercontent.com/assets/6586953/19704718/c12d7a9c-9ad6-11e6-9e03-e83e1d552065.jpg" alt="Drawing" style="width: 80% height: 50%;"/>
+<img src="https://cloud.githubusercontent.com/assets/6586953/19704718/c12d7a9c-9ad6-11e6-9e03-e83e1d552065.jpg" alt="Drawing" style="width: 80% height: 70%;"/>
 
 [Current state of the project]
 
