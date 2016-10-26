@@ -14,11 +14,11 @@ To address the problem, we develop SmartSim, a publicly-available device-accurat
 
 <img src="https://cloud.githubusercontent.com/assets/6586953/19704718/c12d7a9c-9ad6-11e6-9e03-e83e1d552065.jpg" alt="Drawing" style="width: 80% height: 70%;"/>
 
-## [Current state of the project]
+## Current state of the project
 
 The project is in its early stages. Please note that Smart_Home_Sim is currently a research tool.
 
-## [Install]
+## Install
 
 Install of Smart Home Sim:
 
@@ -32,10 +32,6 @@ Please refer to [NILMTK](http://nilmtk.github.io/nilmtk/master/install.html) ins
 
 [Authors]
 
-Dong Chen         - University of Massachusetts Amherst
+*SmartSim: A Device-Accurate Smart Home Simulator for Energy Analytics.*, In Proceedings of *the 2016 IEEE International Conference on Smart Grid Communications (SmartGridComm),* Sydney, Australia, 2016.
 
-David Irwin       - University of Massachusetts Amherst 
-
-Prashant Shenoy   - University of Massachusetts Amherst 
-
-Jeannie Albrecht  - Williams College
+*Dong Chen, David Irwin, Prashant Shenoy.* 
