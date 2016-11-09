@@ -1,4 +1,2 @@
-Twenty-five devices models are included with the current release.
-
-
+Sample devices models:
 https://github.com/sustainablecomputinglab/smartsim/tree/master/v1/sample_appliances
